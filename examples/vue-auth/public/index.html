@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>json-hive • Vue Auth Example</title>
+  <link rel="preconnect" href="https://unpkg.com" />
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, Segoe UI, Roboto, sans-serif; }
+    body { margin: 0; display: grid; min-height: 100dvh; place-items: center; }
+    .card { width: 360px; padding: 20px; border: 1px solid #8883; border-radius: 12px; }
+    h1 { font-size: 1.25rem; margin: 0 0 12px; }
+    label { display: block; font-size: .9rem; margin-top: 10px; }
+    input { width: 100%; padding: 10px; border: 1px solid #8885; border-radius: 8px; margin-top: 6px; }
+    button { padding: 10px 14px; border-radius: 8px; border: 0; cursor: pointer; margin-top: 14px; }
+    .row { display: flex; gap: 8px; }
+    .muted { opacity: .8; font-size: .9rem; }
+    .ok { color: #1b8f3d; }
+    .err { color: #c53232; }
+    .topbar { position: fixed; inset: 0 0 auto 0; padding: 10px 14px; display: flex; justify-content: space-between; background: #0001; backdrop-filter: blur(6px); }
+    .wrap { margin-top: 48px; }
+    pre { white-space: pre-wrap; word-break: break-word; background: #0002; padding: 10px; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+
+  <!-- Vue 3 via CDN -->
+  <script type="module" src="https://unpkg.com/vue@3/dist/vue.esm-browser.prod.js"></script>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
